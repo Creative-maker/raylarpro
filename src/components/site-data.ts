@@ -927,5 +927,340 @@ export const POSTS: Post[] = [
         "url": "https://woocommerce.com/documentation/woocommerce/migrating-to-woocommerce/"
       }
     ]
+  },
+  {
+    "slug": "shopify-email-segmentation-retention",
+    "title": "Shopify Email Segmentation: Build a Retention Programme Customers Want",
+    "tag": "Email",
+    "date": "Nov 2026",
+    "readTime": "9 min read",
+    "desc": "A practical guide to customer segments, useful lifecycle messages, consent-aware targeting, and measuring whether retention marketing creates value.",
+    "img": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1600&h=900&fit=crop",
+    "intro": "Retention marketing is not a schedule of discounts sent to everyone. It is a useful conversation that reflects what a customer has done, what they may need next, and whether they have agreed to receive marketing. Shopify customer segments can group people by rules such as purchase history, location, and subscription status. This guide shows how to turn that capability into a manageable programme, while keeping measurement and customer trust at the centre.",
+    "sections": [
+      {
+        "heading": "Start with a customer question, not a campaign",
+        "body": [
+          "Before creating a segment, write down the business question it should answer. Examples include: who bought a replenishable product but has not returned, which first-time buyers have not placed a second order, and which subscribers have shown interest in a product category? A segment is useful when it leads to a message or decision that would differ from the one you would make for everyone else.",
+          "Shopify's segments are rule-based lists that update as customer records meet or stop meeting the selected criteria. That makes them different from a static spreadsheet export. Begin with a narrow, understandable rule, check the resulting members, then save it with a name your team can interpret later. [1]"
+        ]
+      },
+      {
+        "heading": "Build a small set of useful lifecycle groups",
+        "body": [
+          "A new store does not need dozens of segments. A practical starting set might include subscribed first-time customers, repeat purchasers, lapsed customers, recent purchasers, and customers who have bought a particular category. Add an abandoned-checkout audience only when your platform and consent settings allow the intended communication.",
+          "Each group should have a purpose. A first-time buyer may need product-care advice and help using the item. A repeat customer may appreciate early access to a relevant launch. A lapsed customer may need a genuinely new reason to return, not a sequence of increasingly large discounts. Avoid treating the segment label as proof of intent: a past purchase is a clue, not permission to make unsupported assumptions about a person."
+        ]
+      },
+      {
+        "heading": "Use customer data carefully and respectfully",
+        "body": [
+          "Separate marketing eligibility from purchase behaviour. A customer can have a purchase history without being subscribed to email marketing. Check the subscription status and the rules that apply to your business and customers before sending a campaign. Keep collection notices clear, store only information you need, and make unsubscribe choices easy to find.",
+          "Use location or product preferences only when they materially improve relevance. Do not create sensitive or intrusive inferences from ordinary shopping data. If a segment depends on a custom field, verify that the field is populated consistently and that the customer-facing explanation for collecting it is clear. A segment that is based on unreliable data will send unreliable messages."
+        ]
+      },
+      {
+        "heading": "Match the message to the customer's moment",
+        "body": [
+          "A good lifecycle flow has a clear trigger, a reason to contact the person, and a useful next step. For example, a post-purchase message can explain setup, care, or delivery support. A replenishment reminder can be timed around a reasonable usage window, but should not imply that every customer consumes a product at the same rate. A win-back message can focus on a new collection or helpful update rather than an automatic coupon.",
+          "Keep each email focused. Use a subject line that accurately describes the content, make the call to action specific, and ensure the landing page matches the email. Set sensible exclusions so a customer who has already purchased or unsubscribed does not continue receiving an irrelevant reminder. Shopify's automation reporting provides metrics such as reach, sessions, orders, conversion rate, and sales, which can help evaluate a flow's role. [2]"
+        ]
+      },
+      {
+        "heading": "Measure the programme beyond opens",
+        "body": [
+          "Email opens can be affected by privacy features and technical changes, so do not treat open rate as a direct measure of buying intent. Review delivered volume, clicks, sessions, orders, revenue, unsubscribes, and complaints together. Compare performance with a relevant baseline and allow for the possibility that a customer would have purchased without receiving the message.",
+          "Shopify's customer reports can help you examine new and returning customers, order counts, and other customer patterns. Be aware that some customer reports use a person's full order history, not only orders in the selected reporting period. Read the report definition before describing a result as a campaign-caused repeat purchase. [3]"
+        ]
+      },
+      {
+        "heading": "Use holdouts when you need stronger evidence",
+        "body": [
+          "A campaign's attributed sales are not necessarily incremental sales. Some recipients may have bought anyway, especially loyal customers who purchase frequently. When a list is large enough, keep a randomly selected group out of a campaign or flow and compare outcomes over the same period. Make sure both groups are similar and that another promotion does not affect only one group.",
+          "For a small list, a formal test may be too noisy to support a confident conclusion. In that case, review trends over several sends, include margin and discount cost, and avoid declaring a winner from a handful of orders. Record what changed, the audience, the date range, and any overlapping marketing activity."
+        ]
+      },
+      {
+        "heading": "A practical first-month rollout",
+        "body": [
+          "In week one, audit subscription status, existing automations, and key data fields. In week two, create three to five audience groups and inspect the members manually. In week three, draft one welcome or post-purchase flow that helps customers use what they bought. In week four, review delivery, engagement, orders, unsubscribes, and customer feedback before expanding.",
+          "Keep the first version simple enough to maintain. When the data and process are dependable, add product-specific education, replenishment timing, or win-back tests. The strongest retention system is one the team can explain, monitor, and improve without sending unnecessary messages."
+        ]
+      }
+    ],
+    "takeaway": "Create a small number of consent-aware customer segments, give each message a real purpose, and judge results using orders, margin, customer experience, and suitable comparisons, not opens alone.",
+    "sources": [
+      { "label": "Shopify Help Center: Customer segmentation", "url": "https://help.shopify.com/en/manual/customers/customer-segmentation" },
+      { "label": "Shopify Help Center: Marketing automation metrics and reporting", "url": "https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations/reporting" },
+      { "label": "Shopify Help Center: Customers reports", "url": "https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/customers-reports" }
+    ]
+  },
+  {
+    "slug": "international-shopify-store-expansion",
+    "title": "How to Expand a Shopify Store Internationally Without Guesswork",
+    "tag": "Strategy",
+    "date": "Nov 2026",
+    "readTime": "10 min read",
+    "desc": "A step-by-step framework for selecting a market, localizing products and checkout, planning duties, and validating international SEO before launch.",
+    "img": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=1600&h=900&fit=crop",
+    "intro": "International expansion is more than adding a currency selector. A store must make a credible promise about product availability, pricing, delivery, returns, language, and post-purchase support in each market. Shopify Markets can configure parts of that experience, but the right setup depends on demand, fulfilment, payment availability, tax treatment, and local requirements. This guide offers a staged approach to deciding where to expand and what to validate before inviting customers to buy.",
+    "sections": [
+      {
+        "heading": "Choose a market using evidence from your own store",
+        "body": [
+          "Start by examining customer enquiries, existing orders, shipping requests, website sessions, and conversion by country. A high number of visits alone is not proof of a viable market. Look for an audience that shows purchase intent and can be served at a sustainable cost. Ask whether the product is appropriate for local climate, sizing, regulations, language, and customer expectations.",
+          "Estimate the full order economics for a typical basket: product margin, payment and currency costs, pick-and-pack, shipping, duties or taxes you may need to collect, expected returns, and customer support. Compare that with realistic order values, not an optimistic top-end scenario. Test one or two markets first rather than enabling many countries without a clear operating plan."
+        ]
+      },
+      {
+        "heading": "Define the customer experience by market",
+        "body": [
+          "Shopify Markets lets merchants tailor experiences for groups of customers, including currency, language, pricing, available products, domains, and theme content. Decide which differences actually improve the experience and which create maintenance without enough benefit. A market configuration should reflect how the business can fulfil orders, not just how a currency is displayed. [1]",
+          "Check what a customer sees from the first product view through checkout and confirmation. Confirm the right catalogue, prices, currency, shipping choices, delivery estimates, and policy links. Test with an address in the destination market and a real eligible payment method. A displayed local currency does not necessarily mean every payment provider can process the transaction in that currency."
+        ]
+      },
+      {
+        "heading": "Localize the offer, not just the words",
+        "body": [
+          "Translation is only one part of localization. Review measurements, date formats, product names, imagery, size charts, customer support hours, delivery language, and any references that are specific to another country. Ask someone familiar with the market to review important purchase and policy pages. Machine translation can accelerate a draft, but it should not be the final review for claims, safety information, or legal wording.",
+          "Make local product availability and delivery boundaries clear before checkout. If a product cannot be shipped to a market, do not invite customers to order it and reveal the restriction only after they have added it to their cart. Keep the localized promise aligned with warehouse capability and the support team that will answer questions."
+        ]
+      },
+      {
+        "heading": "Plan tax, duties, and delivery before launch",
+        "body": [
+          "Tax display and import-duty collection vary by destination and business setup. Shopify supports market-specific duties and tax customizations, but duty calculations may be estimates based on product classification, origin, and destination. Confirm the underlying product data and obtain appropriate tax or customs advice for the markets you serve. Do not describe an estimate as a guaranteed final charge. [2]",
+          "Decide whether the customer pays import charges at checkout or may be asked to pay them on delivery, and explain the chosen arrangement plainly. Review carrier coverage, tracking, delivery time ranges, lost-parcel handling, and return shipping costs. If the total landed cost is unclear, shoppers may abandon or feel misled even when the product itself is competitively priced."
+        ]
+      },
+      {
+        "heading": "Choose an international URL structure deliberately",
+        "body": [
+          "A market can use a subfolder, subdomain, or separate country domain. These structures differ in setup effort and how signals are associated with the site. Select an approach the team can maintain and use consistently in internal links, campaigns, and analytics. Avoid launching multiple near-identical country pages unless they provide a genuinely useful local experience.",
+          "Shopify Markets provides international SEO support for configured domains and languages, including hreflang tags, canonical URLs, and sitemap handling. After setting up a market, inspect live pages and search tools to confirm the intended URLs are accessible and consistent. Do not manually add duplicate tags without checking what the theme and platform already output. [3]"
+        ]
+      },
+      {
+        "heading": "Build an operational launch checklist",
+        "body": [
+          "Before launch, test product availability, currency rounding, discount behaviour, taxes, duties, payment authorization, order notifications, fulfilment routing, tracking, refunds, and support replies. Run test orders through the same operational path your team will use. Confirm the order is visible to the right people and the fulfilment partner receives correct data.",
+          "Use a named owner for market setup and a documented process for price changes, translations, inventory, and delivery updates. If two teams own the local content and the product catalogue, agree how changes will be reviewed so a page does not promise a product or shipping option that is no longer available."
+        ]
+      },
+      {
+        "heading": "Evaluate the first 30 to 90 days",
+        "body": [
+          "Compare sessions, add-to-cart behaviour, checkout completion, net sales, contribution margin, delivery time, cancellations, returns, and support contacts by market. Interpret these metrics alongside traffic source and product mix. A market can look attractive on revenue while being unprofitable after shipping subsidies, currency costs, and returns.",
+          "Use customer questions and checkout exits to find friction. If visitors reach checkout but do not complete, investigate payment methods, delivery cost, and delivery timing before rewriting the entire storefront. If orders arrive but returns are unusually high, review product fit, translation, and expectation-setting. Expand only when the experience works reliably for customers and the business."
+        ]
+      }
+    ],
+    "takeaway": "Expand one market at a time, validate the full delivered cost and fulfilment journey, then localize the customer experience and check live SEO signals before scaling.",
+    "sources": [
+      { "label": "Shopify Help Center: Overview of Markets features and concepts", "url": "https://help.shopify.com/en/manual/markets/getting-started/overview" },
+      { "label": "Shopify Help Center: Setting up duties and taxes for markets", "url": "https://help.shopify.com/en/manual/markets/customizations/duties-and-taxes" },
+      { "label": "Shopify Help Center: International SEO for Markets", "url": "https://help.shopify.com/en/manual/markets/seo" }
+    ]
+  },
+  {
+    "slug": "shopify-inventory-planning-guide",
+    "title": "Shopify Inventory Planning: A Practical Guide to Fewer Stock Surprises",
+    "tag": "Strategy",
+    "date": "Nov 2026",
+    "readTime": "9 min read",
+    "desc": "Learn to use inventory reports, sales velocity, supplier lead times, variant accuracy, and ABC analysis to make more deliberate replenishment decisions.",
+    "img": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1600&h=900&fit=crop",
+    "intro": "Inventory decisions affect more than whether a product is available. Too little stock can interrupt sales and disappoint customers, while excess stock ties up cash and may become difficult to sell. Shopify provides inventory tracking and reports, but a merchant still needs a practical replenishment process that reflects supplier lead times, product variation, seasonality, and cash constraints. This guide explains how to build that process without treating a single dashboard figure as a forecast.",
+    "sections": [
+      {
+        "heading": "Make the inventory record trustworthy first",
+        "body": [
+          "A reorder decision is only as good as the quantity recorded in the system. Review product variants, SKUs, barcodes, locations, and inventory tracking settings. Confirm whether products are stocked in more than one place and which location fulfils online orders. If a team records a transfer as a sale or forgets to mark damaged goods unavailable, the on-screen quantity may not match what can actually ship.",
+          "Schedule cycle counts for important products instead of waiting for a once-a-year full count. When a count differs from the system, record the adjustment and its reason. Shopify inventory adjustments retain a history that can help teams investigate discrepancies. [1]"
+        ]
+      },
+      {
+        "heading": "Rank products by business importance",
+        "body": [
+          "ABC analysis groups products according to their contribution to sales or another selected measure. Shopify's ABC product analysis can help identify high-selling products that deserve closer attention. However, the report's grading is based on retail-price revenue and excludes discounts and product cost, so an A grade is not the same as highest profit or highest cash return. Use it as one input, not a complete buying rule. [2]",
+          "Add your own context: gross margin, supplier reliability, minimum order quantities, storage needs, returns, and strategic importance. A slow-moving accessory may be important because customers need it with a hero product. A popular item with poor margin or a long restock delay may need a different plan from a simple revenue ranking."
+        ]
+      },
+      {
+        "heading": "Estimate demand at the variant level",
+        "body": [
+          "Forecast at the level you actually replenish. A product can sell well overall while one size or colour is frequently unavailable. Review sales by SKU or variant, and separate full-price demand from promotional spikes where possible. If a campaign created an unusual burst, do not assume that same pace will continue once the promotion ends.",
+          "Use a consistent lookback period that reflects the product's sales cycle. A short period responds quickly but can be noisy; a long period can hide a recent shift. Note seasonal peaks, launches, price changes, stockouts, and marketing activity. A stockout itself can suppress recorded sales, so the sales history may understate the demand you could have served."
+        ]
+      },
+      {
+        "heading": "Set a reorder point using lead time",
+        "body": [
+          "A useful starting formula is: reorder point equals expected demand during supplier lead time plus a chosen buffer. For example, if a variant sells an average of 4 units per day and the confirmed replenishment lead time is 20 days, expected lead-time demand is 80 units. A business might add a separate buffer for variability, but the right buffer depends on supplier reliability, demand uncertainty, cash, and the cost of running out.",
+          "This is an operating model, not a universal Shopify setting or statistical guarantee. Use actual delivery history rather than a supplier's best-case estimate, and review the threshold when sales or lead times change. For products with a large minimum order quantity, compare the cost of a larger buy with the risk of excess stock and the cash needed for other products."
+        ]
+      },
+      {
+        "heading": "Use reports to review movement and aging",
+        "body": [
+          "Inventory reports can show month-end snapshots, inventory value, units sold, sell-through, and remaining quantity by product. The exact reports and historical coverage depend on the store setup, so check the report definitions and date range. Use these views to identify products that sell quickly, products that have slowed, and stock that has remained for too long. [3]",
+          "Pair movement with margin and seasonality. A product with low recent sales might be a seasonal item between peaks, while a once-popular item may have become obsolete. Decide whether to replenish, bundle, discount, return to a supplier, or stop buying, and document why. A blanket discount can clear stock but also reduce margin on units that would have sold at full price."
+        ]
+      },
+      {
+        "heading": "Coordinate inventory across locations and channels",
+        "body": [
+          "If inventory is shared across stores, marketplaces, retail locations, or fulfilment partners, define which system owns the stock count and how quickly updates synchronize. Confirm whether the quantity shown to shoppers accounts for safety stock, damaged items, reservations, and incoming shipments. Test an order, cancellation, refund, and transfer to see how each event changes availability.",
+          "Make one person accountable for resolving sync failures and stock discrepancies. A documented exception process matters because an integration can be healthy most of the time and still fail at the exact moment a high-demand product sells. Reconcile important SKUs regularly and investigate repeated differences rather than correcting the number without finding the cause."
+        ]
+      },
+      {
+        "heading": "Review a simple weekly inventory rhythm",
+        "body": [
+          "Once a week, review low-stock variants, open purchase orders, supplier delivery updates, recent sales velocity, and products with unusual adjustments. Once a month, review sell-through, aged inventory, margin, and changes in the assortment. Ahead of a seasonal event, build a separate plan using expected demand, campaign timing, and realistic replenishment windows.",
+          "Keep decisions visible: item, current available quantity, expected demand, inbound units, supplier lead time, proposed action, and owner. This prevents a dashboard from becoming an isolated report and makes it easier to explain why an order was placed or delayed. Adjust the method as the catalogue grows, but keep the assumptions explicit."
+        ]
+      }
+    ],
+    "takeaway": "Reliable inventory decisions combine accurate variant counts, demand and lead-time history, margin context, and a recurring review process, not a single sales ranking.",
+    "sources": [
+      { "label": "Shopify Help Center: Adjusting inventory quantities", "url": "https://help.shopify.com/en/manual/inventory-and-locations/adjusting-inventory/adjusting-inventory-quantities" },
+      { "label": "Shopify Help Center: ABC inventory analysis", "url": "https://help.shopify.com/en/manual/inventory-and-locations/fundamentals/abc-analysis" },
+      { "label": "Shopify Help Center: Inventory reports", "url": "https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/inventory-reports" }
+    ]
+  },
+  {
+    "slug": "shopify-returns-policy-customer-experience",
+    "title": "Shopify Returns: Build a Clear Policy and a Better Customer Experience",
+    "tag": "CRO",
+    "date": "Nov 2026",
+    "readTime": "9 min read",
+    "desc": "A practical framework for clear return terms, a smoother Shopify returns process, useful return-reason data, and measuring the full cost of returns.",
+    "img": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1600&h=900&fit=crop",
+    "intro": "A return is both an operational cost and an important customer moment. Unclear terms can create hesitation before purchase and frustration after delivery. A well-designed process makes eligibility, timing, steps, and likely outcomes easy to understand, while helping the business learn why products come back. Shopify provides order tools for managing returns and refunds, but the policy itself must fit the products, fulfilment model, and applicable consumer rules. This guide focuses on the practical experience, not legal advice.",
+    "sections": [
+      {
+        "heading": "Write terms customers can find before buying",
+        "body": [
+          "Place a concise return summary near product and checkout information, then link to the full policy. Explain the time window, condition requirements, excluded items, who pays return shipping, how to start a request, and the expected refund or exchange process. Use plain language and avoid burying important conditions in a long block of legal text.",
+          "Make policy details accurate for each product type and region. If an item is personalised, hygiene-sensitive, digital, or sold through a different fulfilment arrangement, explain the relevant distinction clearly and have the wording reviewed for the jurisdictions where you sell. Do not copy another store's policy or promise a time frame your team cannot consistently meet."
+        ]
+      },
+      {
+        "heading": "Design the process from the customer's point of view",
+        "body": [
+          "A customer should know how to request a return, what information to provide, how to package or ship the product, and how they will receive updates. If you offer exchanges, explain how the replacement is selected and when it will be sent. A return flow that requires repeated emails for basic status information creates avoidable work for both the customer and support team.",
+          "Shopify supports managing returns and exchanges from the order workflow, including return instructions and, where available, self-serve requests. Check the current features and eligibility on your plan, then test the exact path customers will use. [1]"
+        ]
+      },
+      {
+        "heading": "Distinguish a return, refund, exchange, and cancellation",
+        "body": [
+          "These actions are related but not identical. A return records goods coming back. A refund returns money to the customer. An exchange replaces an item. A cancellation stops an order before fulfilment where the order state and store process allow it. Choosing the right action matters for inventory, customer records, return reasons, and financial reconciliation.",
+          "Shopify notes that a refund can be issued without creating a return, but a return cannot be created after the refund has already been issued. When a customer is sending goods back, record the return first if you need the return reason and item movement captured. Review the order and refund details before confirming, especially for partial refunds, shipping refunds, or orders with multiple transactions. [2]"
+        ]
+      },
+      {
+        "heading": "Make the reverse-logistics handoff reliable",
+        "body": [
+          "Decide who approves a request, who receives the parcel, who checks condition, and who updates inventory. Define how to handle damaged, incomplete, or late-arriving items. If a fulfilment partner processes returns, agree on the status updates and evidence the store needs before refunding or restocking.",
+          "Do not return every parcel automatically to sellable stock. A returned item may need inspection, cleaning, repackaging, repair, or disposal. Use a consistent disposition such as sellable, damaged, quality review, or supplier return. Keep inventory quantities aligned with the actual condition of the goods, and preserve a record of adjustments."
+        ]
+      },
+      {
+        "heading": "Use return reasons to improve products and pages",
+        "body": [
+          "Offer a short, structured reason list such as wrong size, not as expected, damaged, changed mind, or arrived too late, with an optional comment. Keep the choices neutral and allow customers to explain a reason that does not fit. Review patterns by SKU, variant, supplier, campaign, and fulfilment route, not only as one store-wide return percentage.",
+          "A repeated fit issue may call for clearer measurements or model context. A product that is frequently described as different from its photos may need better imagery or a more precise description. Damage may indicate packaging or carrier problems. A high return rate alone does not identify the cause, so pair the reason data with product feedback and operational checks."
+        ]
+      },
+      {
+        "heading": "Measure cost and customer impact together",
+        "body": [
+          "Track return rate by order and by item, refund amount, return shipping, handling time, resale condition, exchange rate, and time to resolution. Measure the effect on contribution margin rather than looking only at gross sales. A convenient exchange can preserve an order, but the operational and shipping costs still matter.",
+          "Compare products fairly. A category with more variants or higher consideration may naturally have different return behaviour from a consumable. Compare equivalent periods and note promotions, assortment, and policy changes. Do not pressure support staff to reject valid requests simply to improve a dashboard metric; that can create customer and compliance problems that outweigh a short-term reduction."
+        ]
+      },
+      {
+        "heading": "A practical returns quality check",
+        "body": [
+          "Place a test order and read the policy as a new customer. Confirm the return link works on mobile, the steps are understandable, and the support contact is reachable. Walk through a request, label creation if offered, receipt, inspection, inventory update, refund or exchange, and confirmation email. Check that partial refunds and shipping charges behave as expected.",
+          "After launch, review a sample of completed cases monthly. Look for avoidable back-and-forth, missing statuses, inconsistent refund handling, or products that repeatedly generate the same reason. Fix the underlying cause where possible and update the policy only when the actual process has changed."
+        ]
+      }
+    ],
+    "takeaway": "Clear return terms and a reliable operational process build confidence before purchase and turn return data into specific improvements, while refunds, returns, and exchanges remain accurately recorded.",
+    "sources": [
+      { "label": "Shopify Help Center: Returns and exchanges", "url": "https://help.shopify.com/en/manual/fulfillment/managing-orders/returns" },
+      { "label": "Shopify Help Center: Refunding orders", "url": "https://help.shopify.com/en/manual/fulfillment/managing-orders/refunding-orders" },
+      { "label": "Shopify Help Center: Managing orders", "url": "https://help.shopify.com/en/manual/fulfillment/managing-orders" }
+    ]
+  },
+  {
+    "slug": "shopify-marketing-attribution-measurement",
+    "title": "Shopify Marketing Attribution: Measure Channels Without Chasing Perfect Numbers",
+    "tag": "Strategy",
+    "date": "Nov 2026",
+    "readTime": "10 min read",
+    "desc": "A practical measurement framework for Shopify campaigns, UTMs, platform reporting differences, contribution margin, and more defensible channel decisions.",
+    "img": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1600&h=900&fit=crop",
+    "intro": "Marketing reports rarely agree perfectly. Shopify, an advertising platform, an email tool, and an analytics product may each use different attribution windows, identity signals, and definitions. The goal is not to force every number to match, but to understand what each system measures and make better decisions from consistent evidence. This guide lays out a practical measurement approach for Shopify merchants, from campaign naming through profitability and testing.",
+    "sections": [
+      {
+        "heading": "Understand the question each report answers",
+        "body": [
+          "A session report describes visits under a particular tracking definition. An order report records completed transactions. An ad platform may attribute an order to an earlier view or click under its own window. Shopify's marketing views provide attributed sales, sessions, orders, and paths to purchase, but the result can differ from another platform because the systems use different attribution methods. [1]",
+          "Before comparing reports, write down the metric, date range, timezone, attribution window, and channel definition. Confirm whether the reported sales include taxes, shipping, discounts, or refunds. Comparing two labels called revenue without checking those details can create a false disagreement."
+        ]
+      },
+      {
+        "heading": "Create a consistent campaign naming system",
+        "body": [
+          "Use UTMs or Shopify campaign links consistently so traffic can be grouped by source, medium, campaign, and content. Choose a simple lowercase naming convention and document it. For example, use the same source name for the same platform every time, and avoid switching between abbreviations and full names across campaigns.",
+          "Keep campaign names descriptive but stable. Separate a campaign concept from individual creative versions so results can be compared at the right level. Test links before sending them, check that redirects preserve query parameters, and ensure tracking does not expose personal information in URLs. Shopify's campaign tools support shareable links and reporting for campaign activity, but the data still depends on correct setup. [2]"
+        ]
+      },
+      {
+        "heading": "Use one source of truth for each operational metric",
+        "body": [
+          "For an agreed finance view, use order and refund records from the commerce system and reconcile them with accounting. For campaign reach and delivery, use the relevant advertising or email platform. For on-site behaviour, use the analytics implementation whose event definitions you have validated. Do not assume one dashboard is authoritative for every question.",
+          "Document which system supplies each recurring report and how often the data refreshes. Shopify notes that some marketing report metrics can take time to update, so avoid treating a report viewed immediately after a campaign as final. Keep an export or dated snapshot if you need to compare a campaign after reporting definitions change."
+        ]
+      },
+      {
+        "heading": "Look beyond attributed revenue to contribution",
+        "body": [
+          "A channel can report strong attributed sales and still be unprofitable after advertising spend, product costs, fulfilment, payment costs, discounts, and returns. Where possible, calculate contribution after variable costs and compare it with the acquisition cost for the same customer or order definition. Use blended marketing efficiency as a broad business check, not as proof that any one channel caused the result.",
+          "Separate new-customer acquisition from returning-customer orders. A campaign that reaches loyal customers may receive credit for purchases that would have happened anyway. If the business has a longer buying cycle, include a period that captures the journey without extending it so far that unrelated marketing gets credit. State the assumptions whenever sharing a result."
+        ]
+      },
+      {
+        "heading": "Use experiments to estimate incremental impact",
+        "body": [
+          "Attribution assigns credit according to a model; experimentation asks what changed because the marketing ran. When volume and operations permit, test a holdout group, matched audience, geography, or a controlled campaign variation. Decide the outcome metric and duration before the test starts, and avoid changing several major factors at the same time.",
+          "Small stores often lack enough volume for a clean statistical conclusion. If a test is underpowered, call it directional rather than conclusive. Combine it with customer surveys, new-customer mix, search demand, and longer-term margin trends. A measurement framework should communicate uncertainty honestly, not manufacture certainty from small numbers."
+        ]
+      },
+      {
+        "heading": "Review email and automation reporting in context",
+        "body": [
+          "Email reporting can show reach, sessions, orders, conversion, sales, and link activity. These measures are useful for diagnosing engagement, but they do not prove that every attributed order was caused by the email. Consider whether the recipient had recently purchased, whether the same offer ran in paid media, and whether a holdout or baseline is available. [3]",
+          "Treat open activity cautiously because privacy technologies and automated systems can affect it. Prefer a combination of clicks, site sessions, completed orders, unsubscribes, and margin. Check that promotional codes and UTMs are consistent across the email, the landing page, and the order record."
+        ]
+      },
+      {
+        "heading": "Build a concise monthly decision report",
+        "body": [
+          "A useful monthly view can include spend, new customers, orders, net sales, contribution after variable costs, conversion by device, returning-customer share, and a short note on campaign changes. Show a comparable prior period and annotate major promotions, launches, stockouts, and tracking changes. Avoid filling a dashboard with metrics that do not lead to an action.",
+          "For each channel, record the decision: increase, maintain, reduce, test, or investigate. Include the evidence and its limitation. If attribution is inconsistent, fix campaign naming or tracking before shifting budget based on a noisy report. Revisit definitions periodically so the team continues comparing like with like."
+        ]
+      }
+    ],
+    "takeaway": "Standardize campaign tracking, understand each report's attribution rules, reconcile against order economics, and use controlled tests where possible before claiming a channel caused growth.",
+    "sources": [
+      { "label": "Shopify Help Center: Measuring marketing performance", "url": "https://help.shopify.com/en/manual/promoting-marketing/analyze-marketing/marketing-performance" },
+      { "label": "Shopify Help Center: Understanding campaigns", "url": "https://help.shopify.com/en/manual/promoting-marketing/create-marketing/campaigns/understanding-campaigns" },
+      { "label": "Shopify Help Center: Shopify Email analytics", "url": "https://help.shopify.com/en/manual/promoting-marketing/analyze-marketing/shopify-email-analytics" }
+    ]
   }
 ];

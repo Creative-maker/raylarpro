@@ -6,3 +6,7 @@
 # Educational blog content
 - [x] Expand all six existing articles with explanations, examples, practical checks, and reliable references without changing their layout.
 - [x] Verify the expanded articles render and existing article links still work.
+
+# Additional blog articles
+- [x] Add five detailed Shopify guides with official references to the shared blog catalog.
+- [x] Update the LLMs page and verify article rendering and sitemap inclusion.

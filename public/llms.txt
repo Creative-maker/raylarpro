@@ -33,6 +33,11 @@ RaylarPro helps Shopify merchants design, build, and grow their online stores. W
 - [A Product Page That Sells](https://www.raylarpro.com/blog/product-page-that-sells): Anatomy of a high-converting product page.
 - [SEO for Shopify Stores](https://www.raylarpro.com/blog/seo-for-shopify-stores): Ranking a Shopify store on Google.
 - [Shopify vs WooCommerce](https://www.raylarpro.com/blog/shopify-vs-woocommerce): Choosing the right platform.
+- [Shopify Email Segmentation](https://www.raylarpro.com/blog/shopify-email-segmentation-retention): Customer segments, lifecycle messaging, and retention measurement.
+- [International Shopify Expansion](https://www.raylarpro.com/blog/international-shopify-store-expansion): Market selection, localization, duties, and international SEO.
+- [Shopify Inventory Planning](https://www.raylarpro.com/blog/shopify-inventory-planning-guide): Inventory accuracy, replenishment, demand, and stock decisions.
+- [Shopify Returns Guide](https://www.raylarpro.com/blog/shopify-returns-policy-customer-experience): Clear return policies, operational workflows, and return analysis.
+- [Shopify Marketing Attribution](https://www.raylarpro.com/blog/shopify-marketing-attribution-measurement): Campaign tracking, reporting differences, and channel measurement.
 
 ## Optional
 
