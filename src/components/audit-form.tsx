@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { ArrowUpRight, CheckCircle2, Loader2 } from "lucide-react";
 import { z } from "zod";
 import { supabase } from "@/integrations/supabase/client";
+import { FestiveAuditBonus } from "@/components/seasonal-features";
 
 const schema = z.object({
   name: z.string().trim().nonempty({ message: "Please enter your name" }).max(100),
@@ -90,6 +91,7 @@ export function AuditForm({ serviceSlug, serviceName }: Props) {
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
               Tell me about your store and I'll send back a prioritised list of fixes , no cost, no obligation.
             </p>
+            <FestiveAuditBonus className="mt-4" />
           </div>
 
           <div>

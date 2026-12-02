@@ -19,6 +19,7 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import { Marquee, Header, FloatingButtons } from "../components/site-chrome";
 import { PremiumFooter } from "../components/premium-footer";
 import { IntentPopup } from "../components/intent-popup";
+import { FestiveSeasonChrome } from "../components/seasonal-features";
 
 function NotFoundComponent() {
   return (
@@ -179,6 +180,7 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       <div className="min-h-screen bg-background text-foreground">
+        <FestiveSeasonChrome />
         <Marquee />
         <Header />
         <main>

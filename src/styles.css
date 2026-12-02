@@ -112,3 +112,49 @@
 .animate-marquee {
   animation: marquee-scroll 40s linear infinite;
 }
+
+.seasonal-snowfall {
+  position: fixed;
+  inset: 0;
+  z-index: 35;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.seasonal-snowfall > svg {
+  position: absolute;
+  top: -1.5rem;
+  width: 0.8rem;
+  height: 0.8rem;
+  color: var(--color-foreground);
+  opacity: 0.24;
+  animation: festive-snowfall 14s linear infinite;
+}
+
+.seasonal-snowfall > svg:nth-child(1) { left: 3%; animation-duration: 14s; animation-delay: -8s; }
+.seasonal-snowfall > svg:nth-child(2) { left: 10%; animation-duration: 18s; animation-delay: -14s; }
+.seasonal-snowfall > svg:nth-child(3) { left: 17%; animation-duration: 13s; animation-delay: -4s; }
+.seasonal-snowfall > svg:nth-child(4) { left: 24%; animation-duration: 17s; animation-delay: -11s; }
+.seasonal-snowfall > svg:nth-child(5) { left: 31%; animation-duration: 15s; animation-delay: -7s; }
+.seasonal-snowfall > svg:nth-child(6) { left: 38%; animation-duration: 19s; animation-delay: -16s; }
+.seasonal-snowfall > svg:nth-child(7) { left: 45%; animation-duration: 14s; animation-delay: -3s; }
+.seasonal-snowfall > svg:nth-child(8) { left: 52%; animation-duration: 17s; animation-delay: -12s; }
+.seasonal-snowfall > svg:nth-child(9) { left: 59%; animation-duration: 12s; animation-delay: -5s; }
+.seasonal-snowfall > svg:nth-child(10) { left: 66%; animation-duration: 18s; animation-delay: -9s; }
+.seasonal-snowfall > svg:nth-child(11) { left: 73%; animation-duration: 15s; animation-delay: -13s; }
+.seasonal-snowfall > svg:nth-child(12) { left: 80%; animation-duration: 20s; animation-delay: -17s; }
+.seasonal-snowfall > svg:nth-child(13) { left: 87%; animation-duration: 14s; animation-delay: -6s; }
+.seasonal-snowfall > svg:nth-child(14) { left: 94%; animation-duration: 18s; animation-delay: -10s; }
+.seasonal-snowfall > svg:nth-child(15) { left: 7%; animation-duration: 16s; animation-delay: -2s; }
+.seasonal-snowfall > svg:nth-child(16) { left: 91%; animation-duration: 13s; animation-delay: -12s; }
+
+@keyframes festive-snowfall {
+  from { transform: translate3d(0, -8vh, 0) rotate(0deg); }
+  to { transform: translate3d(7vw, 112vh, 0) rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .seasonal-snowfall {
+    display: none;
+  }
+}

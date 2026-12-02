@@ -22,6 +22,9 @@ import {
 import { z } from "zod";
 import { runStoreAudit } from "@/lib/store-audit.functions";
 import type { AuditResult } from "@/lib/store-audit";
+import { useFestiveSeason } from "@/lib/festive-season";
+import { FestiveAuditBonus } from "@/components/seasonal-features";
+import festiveSanta from "@/assets/festive-santa.png";
 
 const SESSION_KEY = "raylarpro.intent-popup.seen";
 const DELAY_MS = 15000;
@@ -127,6 +130,7 @@ export function IntentPopup() {
   const [result, setResult] = useState<AuditResult | null>(null);
   const [errorMsg, setErrorMsg] = useState("");
   const dialogRef = useRef<HTMLDivElement>(null);
+  const festiveSeason = useFestiveSeason();
   const audit = useServerFn(runStoreAudit);
 
   const close = useCallback(() => {
@@ -352,6 +356,21 @@ export function IntentPopup() {
                   onSubmit={submit}
                   noValidate
                 >
+                  {festiveSeason && (
+                    <div className="mb-4 flex items-center gap-3 rounded-2xl border border-primary/20 bg-primary-soft/40 p-3 pr-12">
+                      <img
+                        src={festiveSanta}
+                        alt="Santa Claus holding a holiday gift"
+                        loading="lazy"
+                        width={816}
+                        height={816}
+                        className="h-16 w-16 shrink-0 object-contain sm:h-20 sm:w-20"
+                      />
+                      <p className="text-sm font-semibold leading-relaxed text-foreground">
+                        Santa brought a little extra for your store this season.
+                      </p>
+                    </div>
+                  )}
                   <button
                     type="button"
                     onClick={() => setStep("intent")}
@@ -365,6 +384,7 @@ export function IntentPopup() {
                   <p className="mt-3 max-w-lg text-sm leading-relaxed text-muted-foreground">
                     Enter your store URL and I'll run a quick conversion, trust, UX, performance and SEO check.
                   </p>
+                  <FestiveAuditBonus className="mt-4 max-w-lg" />
 
                   <div className="mt-6 grid gap-4">
                     <div>

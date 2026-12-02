@@ -16,6 +16,7 @@ import { ServicesEditorial } from "@/components/services-editorial";
 import { CASE_STUDIES } from "@/components/case-study-data";
 import { StoreThumb } from "@/components/store-thumb";
 import { StoreRecommendations } from "@/components/store-recommendations";
+import { FestivePortraitBadge } from "@/components/seasonal-features";
 
 
 
@@ -165,6 +166,7 @@ function Hero() {
               className="absolute inset-x-0 bottom-0 mx-auto h-[105%] w-auto object-contain object-bottom"
             />
           </div>
+          <FestivePortraitBadge />
 
           {/* floating rotating badge */}
           <motion.div
