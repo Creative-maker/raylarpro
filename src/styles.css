@@ -124,10 +124,10 @@
 .seasonal-snowfall > svg {
   position: absolute;
   top: -1.5rem;
-  width: 0.8rem;
-  height: 0.8rem;
+  width: 0.7rem;
+  height: 0.7rem;
   color: var(--color-foreground);
-  opacity: 0.24;
+  opacity: 0.16;
   animation: festive-snowfall 14s linear infinite;
 }
 

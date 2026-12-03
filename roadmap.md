@@ -12,5 +12,5 @@
 - [x] Update the LLMs page and verify article rendering and sitemap inclusion.
 
 # Festive season website features
-- [ ] Add the December holiday banner, snowfall, Santa accents, audit bonus, and popup mascot.
-- [ ] Automatically remove all festive features after January 3, 2027, and verify the date cutoff.
+- [x] Add the December holiday banner, snowfall, Santa accents, audit bonus, and popup mascot.
+- [x] Automatically remove all festive features after January 3, 2027, and verify the date cutoff.

@@ -16,7 +16,8 @@ export function FestiveSeasonChrome() {
       <aside className="relative z-40 border-b border-primary/20 bg-primary-soft px-4 py-2.5 text-accent-foreground" aria-label="Holiday announcement">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-3 gap-y-1 text-center text-xs font-semibold sm:text-sm">
           <Snowflake className="h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
-          <span>Holiday bonus, a Q1 2027 priority roadmap with your free Shopify store audit.</span>
+          <span className="hidden sm:inline">Holiday bonus, a Q1 2027 priority roadmap with your free Shopify store audit.</span>
+          <span className="sm:hidden">Free audit + Q1 2027 roadmap</span>
           <Link to="/services" className="inline-flex items-center gap-1 font-bold underline underline-offset-2">
             Get your free audit <ArrowRight className="h-3.5 w-3.5" />
           </Link>
