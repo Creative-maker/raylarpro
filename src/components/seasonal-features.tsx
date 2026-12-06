@@ -2,8 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowRight, Snowflake, Sparkles } from "lucide-react";
 import { useFestiveSeason } from "@/lib/festive-season";
 
-export function FestiveSeasonChrome() {
-  const active = useFestiveSeason();
+export function FestiveSeasonChrome({ active }: { active: boolean }) {
   if (!active) return null;
 
   return (

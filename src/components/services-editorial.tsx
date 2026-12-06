@@ -356,7 +356,7 @@ export function ServicesEditorial() {
     <section className="relative overflow-hidden bg-background py-20 md:py-28">
       <div className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute left-1/2 top-10 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-primary/10 blur-3xl" />
-        <div className="absolute -right-24 bottom-10 h-[320px] w-[420px] rounded-full bg-emerald-300/10 blur-3xl" />
+        <div className="absolute -right-24 bottom-10 h-[320px] w-[420px] rounded-full bg-holiday-green/10 blur-3xl" />
       </div>
 
       <div className="mx-auto max-w-7xl px-4 md:px-6">
@@ -405,7 +405,7 @@ export function ServicesEditorial() {
             to="/services"
             hash="service-categories"
             aria-label="View all services on the services page"
-            className="group/cta inline-flex items-center gap-2 rounded-full bg-foreground px-6 py-3 text-sm font-semibold text-background transition hover:shadow-[0_18px_50px_-14px_oklch(0.66_0.19_145/0.7)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+            className="group/cta inline-flex items-center gap-2 rounded-full bg-foreground px-6 py-3 text-sm font-semibold text-background transition hover:shadow-xl hover:shadow-primary/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
           >
             View All Services
             <span className="grid h-6 w-6 place-items-center rounded-full bg-primary text-primary-foreground transition-transform group-hover/cta:translate-x-0.5">

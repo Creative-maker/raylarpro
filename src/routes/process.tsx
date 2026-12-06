@@ -111,7 +111,7 @@ function ProcessPage() {
                   className="relative flex flex-col gap-5 rounded-3xl border border-border bg-card p-6 md:flex-row md:p-8"
                 >
                   <div className="flex items-center gap-4 md:block">
-                    <span className="grid h-14 w-14 flex-none place-items-center rounded-2xl bg-foreground text-background shadow-[0_10px_30px_-12px_oklch(0.66_0.19_145/0.6)]">
+                    <span className="grid h-14 w-14 flex-none place-items-center rounded-2xl bg-foreground text-background shadow-lg shadow-primary/20">
                       <s.icon className="h-6 w-6 text-primary" />
                     </span>
                     <span className="mt-3 block text-xs font-bold uppercase tracking-[0.18em] text-primary md:text-center">

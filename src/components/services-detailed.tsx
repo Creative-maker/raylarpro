@@ -211,7 +211,7 @@ function DetailedCard({ service, index }: { service: Detailed; index: number }) 
           {/* Left: story + outcomes */}
           <div>
             <div className="flex items-center gap-3">
-              <div className="grid h-14 w-14 place-items-center rounded-2xl bg-gradient-to-br from-primary to-emerald-500 text-primary-foreground shadow-lg shadow-primary/25">
+              <div className="grid h-14 w-14 place-items-center rounded-2xl bg-gradient-to-br from-primary to-holiday-green text-primary-foreground shadow-lg shadow-primary/25">
                 <Icon className="h-7 w-7" />
               </div>
               <div className="text-xs font-bold uppercase tracking-[0.2em] text-primary">

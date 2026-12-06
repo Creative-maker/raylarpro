@@ -20,6 +20,7 @@ import { Marquee, Header, FloatingButtons } from "../components/site-chrome";
 import { PremiumFooter } from "../components/premium-footer";
 import { IntentPopup } from "../components/intent-popup";
 import { FestiveSeasonChrome } from "../components/seasonal-features";
+import { useFestiveSeason } from "../lib/festive-season";
 
 function NotFoundComponent() {
   return (
@@ -176,17 +177,26 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const isFestive = useFestiveSeason();
+
+  useEffect(() => {
+    const iconHref = isFestive ? "/favicon-festive.png" : "/favicon.png";
+    const icon = document.querySelector<HTMLLinkElement>('link[rel="icon"]');
+    const touchIcon = document.querySelector<HTMLLinkElement>('link[rel="apple-touch-icon"]');
+    if (icon && icon.getAttribute("href") !== iconHref) icon.href = iconHref;
+    if (touchIcon && touchIcon.getAttribute("href") !== iconHref) touchIcon.href = iconHref;
+  }, [isFestive]);
 
   return (
     <QueryClientProvider client={queryClient}>
-      <div className="min-h-screen bg-background text-foreground">
-        <FestiveSeasonChrome />
+      <div className={`min-h-screen bg-background text-foreground ${isFestive ? "holiday-theme" : ""}`}>
+        <FestiveSeasonChrome active={isFestive} />
         <Marquee />
-        <Header />
+        <Header festive={isFestive} />
         <main>
           <Outlet />
         </main>
-        <PremiumFooter />
+        <PremiumFooter festive={isFestive} />
         <FloatingButtons />
         <IntentPopup />
       </div>

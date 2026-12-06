@@ -14,3 +14,9 @@
 # Festive season website features
 - [x] Add the December holiday banner, snowfall, Santa accents, audit bonus, and popup mascot.
 - [x] Automatically remove all festive features after January 3, 2027, and verify the date cutoff.
+
+# Temporary Christmas branding and site redesign
+- [ ] Use the uploaded Santa-hat logo and create a matching seasonal favicon.
+- [ ] Apply a cohesive Christmas color and visual theme across all pages without changing their content or layout.
+- [ ] Restore the regular branding and theme automatically starting January 4, 2027.
+- [ ] Verify desktop and mobile pages and run the date-cutoff tests.

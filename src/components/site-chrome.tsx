@@ -3,8 +3,18 @@ import { Link } from "@tanstack/react-router";
 import { motion } from "framer-motion";
 import { ArrowUpRight, Linkedin, Menu, X, MessageCircle, Calendar, Rocket } from "lucide-react";
 import { MARQUEE_TEXT, NAV, CALENDLY, WHATSAPP } from "./site-data";
-import { FestiveSantaHat } from "./seasonal-features";
 import raylarLogo from "@/assets/raylar-logo.png";
+import christmasLogo from "@/assets/raylar-logo-christmas.webp.asset.json";
+
+export function BrandLogo({ festive }: { festive: boolean }) {
+  return (
+    <img
+      src={festive ? christmasLogo.url : raylarLogo}
+      alt="RaylarPro logo"
+      className="h-full w-full object-contain"
+    />
+  );
+}
 
 export function Marquee() {
   const item = (
@@ -31,7 +41,7 @@ export function Marquee() {
 
 export function PillCTA({ href, to, children, className = "" }: { href?: string; to?: string; children: React.ReactNode; className?: string }) {
   const inner = (
-    <span className={`group relative inline-flex items-center gap-2 rounded-full bg-foreground py-2 pl-5 pr-2 text-sm font-semibold text-background shadow-[0_10px_30px_-10px_oklch(0.66_0.19_145/0.45)] transition hover:shadow-[0_14px_40px_-10px_oklch(0.66_0.19_145/0.7)] ${className}`}>
+    <span className={`group relative inline-flex items-center gap-2 rounded-full bg-foreground py-2 pl-5 pr-2 text-sm font-semibold text-background shadow-lg shadow-primary/20 transition hover:shadow-xl hover:shadow-primary/30 ${className}`}>
       <span>{children}</span>
       <span className="grid h-8 w-8 place-items-center rounded-full bg-primary text-primary-foreground transition-transform duration-300 group-hover:translate-x-0.5 group-hover:rotate-12">
         <ArrowUpRight className="h-4 w-4" />
@@ -42,7 +52,7 @@ export function PillCTA({ href, to, children, className = "" }: { href?: string;
   return <a href={href} target="_blank" rel="noreferrer">{inner}</a>;
 }
 
-export function Header() {
+export function Header({ festive }: { festive: boolean }) {
   const [open, setOpen] = useState(false);
   return (
     <motion.header
@@ -52,11 +62,10 @@ export function Header() {
       className="sticky top-3 z-40 px-3 md:top-5 md:px-6"
     >
       <div className="pointer-events-none absolute inset-x-6 top-1/2 -z-10 h-16 -translate-y-1/2 rounded-full bg-primary/20 blur-2xl" />
-      <div className="mx-auto flex h-[62px] w-full max-w-[1300px] items-center justify-between rounded-full border border-primary/30 bg-foreground/90 px-3 pl-5 text-background shadow-[0_10px_40px_-10px_rgba(0,0,0,0.35),0_0_0_1px_oklch(0.66_0.19_145/0.15),0_0_30px_-5px_oklch(0.66_0.19_145/0.35)] backdrop-blur-xl md:h-[70px] md:pl-6">
+      <div className="mx-auto flex h-[62px] w-full max-w-[1300px] items-center justify-between rounded-full border border-primary/30 bg-foreground/90 px-3 pl-5 text-background shadow-xl shadow-primary/15 backdrop-blur-xl md:h-[70px] md:pl-6">
         <Link to="/" className="flex items-center gap-2 shrink-0">
           <span className="relative grid h-8 w-8 place-items-center rounded-lg bg-white p-1">
-            <img src={raylarLogo} alt="RaylarPro logo" className="h-full w-full object-contain" />
-            <FestiveSantaHat />
+            <BrandLogo festive={festive} />
           </span>
           <span className="text-base font-bold tracking-tight">RaylarPro</span>
         </Link>
@@ -101,13 +110,13 @@ export function Header() {
   );
 }
 
-export function Footer() {
+export function Footer({ festive = false }: { festive?: boolean }) {
   return (
     <footer className="border-t border-border bg-background py-10">
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 md:flex-row md:px-6">
         <Link to="/" className="flex items-center gap-2">
           <span className="grid h-8 w-8 place-items-center rounded-lg bg-white p-1 ring-1 ring-border">
-            <img src={raylarLogo} alt="RaylarPro logo" className="h-full w-full object-contain" />
+            <BrandLogo festive={festive} />
           </span>
           <span className="font-bold">RaylarPro</span>
         </Link>

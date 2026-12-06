@@ -35,6 +35,8 @@
   --color-surface: var(--surface);
   --color-marquee: var(--marquee);
   --color-marquee-foreground: var(--marquee-foreground);
+  --color-holiday-green: var(--holiday-green);
+  --color-holiday-gold: var(--holiday-gold);
 }
 
 :root {
@@ -62,6 +64,8 @@
   --surface: oklch(0.985 0.005 250);
   --marquee: oklch(0.2 0.03 160);
   --marquee-foreground: oklch(1 0 0);
+  --holiday-green: oklch(0.66 0.19 145);
+  --holiday-gold: oklch(0.72 0.14 80);
 }
 
 .dark {
@@ -88,6 +92,82 @@
   --surface: oklch(0.18 0.02 260);
   --marquee: oklch(0.14 0.02 260);
   --marquee-foreground: oklch(1 0 0);
+}
+
+.holiday-theme {
+  --background: oklch(0.995 0.006 38);
+  --foreground: oklch(0.2 0.045 155);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.2 0.045 155);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.2 0.045 155);
+  --primary: oklch(0.52 0.21 28);
+  --primary-foreground: oklch(1 0 0);
+  --primary-soft: oklch(0.96 0.035 25);
+  --secondary: oklch(0.965 0.018 154);
+  --secondary-foreground: oklch(0.2 0.045 155);
+  --muted: oklch(0.975 0.01 38);
+  --muted-foreground: oklch(0.48 0.025 155);
+  --accent: oklch(0.95 0.055 82);
+  --accent-foreground: oklch(0.29 0.075 155);
+  --destructive: oklch(0.52 0.21 28);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.91 0.022 42);
+  --input: oklch(0.91 0.022 42);
+  --ring: oklch(0.52 0.21 28);
+  --surface: oklch(0.978 0.012 40);
+  --marquee: oklch(0.29 0.075 155);
+  --marquee-foreground: oklch(0.99 0.004 38);
+  --holiday-green: oklch(0.3 0.075 155);
+  --holiday-gold: oklch(0.72 0.14 80);
+}
+
+.dark .holiday-theme {
+  --background: oklch(0.16 0.035 155);
+  --foreground: oklch(0.98 0.006 38);
+  --card: oklch(0.21 0.04 155);
+  --card-foreground: oklch(0.98 0.006 38);
+  --popover: oklch(0.21 0.04 155);
+  --popover-foreground: oklch(0.98 0.006 38);
+  --primary: oklch(0.69 0.18 28);
+  --primary-foreground: oklch(0.16 0.035 155);
+  --primary-soft: oklch(0.29 0.075 28);
+  --secondary: oklch(0.28 0.045 155);
+  --secondary-foreground: oklch(0.98 0.006 38);
+  --muted: oklch(0.27 0.04 155);
+  --muted-foreground: oklch(0.75 0.02 42);
+  --accent: oklch(0.34 0.08 80);
+  --accent-foreground: oklch(0.92 0.1 82);
+  --destructive: oklch(0.69 0.18 28);
+  --destructive-foreground: oklch(0.16 0.035 155);
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 16%);
+  --ring: oklch(0.69 0.18 28);
+  --surface: oklch(0.19 0.04 155);
+  --marquee: oklch(0.13 0.03 155);
+  --marquee-foreground: oklch(0.98 0.006 38);
+  --holiday-green: oklch(0.39 0.08 155);
+  --holiday-gold: oklch(0.78 0.14 82);
+}
+
+.holiday-theme main {
+  background-image: radial-gradient(circle at 1px 1px, color-mix(in oklab, var(--holiday-gold) 10%, transparent) 1px, transparent 0);
+  background-size: 32px 32px;
+}
+
+.holiday-theme header > div:nth-child(2) {
+  border-color: color-mix(in oklab, var(--holiday-gold) 48%, transparent);
+  box-shadow: 0 0 0 1px color-mix(in oklab, var(--holiday-gold) 12%, transparent), 0 14px 34px -18px color-mix(in oklab, var(--primary) 45%, transparent);
+}
+
+.holiday-theme .seasonal-snowfall > svg {
+  color: var(--holiday-gold);
+  opacity: 0.2;
+}
+
+@utility seasonal-dots {
+  background-image: radial-gradient(circle at 1px 1px, color-mix(in oklab, var(--primary) 8%, transparent) 1px, transparent 0);
+  background-size: 28px 28px;
 }
 
 @layer base {

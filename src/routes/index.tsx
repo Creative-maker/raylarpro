@@ -84,8 +84,8 @@ function Hero() {
       {/* ambient background */}
       <div className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute -top-24 left-1/2 h-[520px] w-[520px] -translate-x-1/2 rounded-full bg-primary/15 blur-3xl" />
-        <div className="absolute bottom-0 right-0 h-[380px] w-[380px] rounded-full bg-emerald-300/20 blur-3xl" />
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_1px_1px,oklch(0.66_0.19_145/0.08)_1px,transparent_0)] [background-size:28px_28px]" />
+        <div className="absolute bottom-0 right-0 h-[380px] w-[380px] rounded-full bg-holiday-green/15 blur-3xl" />
+        <div className="absolute inset-0 seasonal-dots" />
       </div>
 
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 md:px-6 lg:grid-cols-[1.05fr_1fr] lg:gap-6">
@@ -152,12 +152,12 @@ function Hero() {
           className="relative mx-auto h-[560px] w-full max-w-[560px] lg:h-[640px]"
         >
           {/* blobs */}
-          <div className="absolute left-1/2 top-1/2 h-[420px] w-[420px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-gradient-to-br from-primary to-emerald-400 blur-2xl opacity-30" />
+          <div className="absolute left-1/2 top-1/2 h-[420px] w-[420px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-gradient-to-br from-primary to-holiday-green blur-2xl opacity-30" />
           <div className="absolute right-6 top-10 h-40 w-40 rounded-full bg-primary/30 blur-2xl" />
-          <div className="absolute left-4 bottom-16 h-56 w-56 rounded-full bg-emerald-300/40 blur-3xl" />
+          <div className="absolute left-4 bottom-16 h-56 w-56 rounded-full bg-holiday-green/25 blur-3xl" />
 
           {/* portrait circle */}
-          <div className="absolute inset-x-6 bottom-0 top-6 overflow-hidden rounded-[36px] bg-gradient-to-br from-primary/15 via-background to-emerald-50 ring-1 ring-primary/20">
+          <div className="absolute inset-x-6 bottom-0 top-6 overflow-hidden rounded-[36px] bg-gradient-to-br from-primary/15 via-background to-primary-soft ring-1 ring-primary/20">
             <img
               src={heroShot}
               alt="RaylarPro Shopify expert"
@@ -200,11 +200,11 @@ function Hero() {
             <div className="mt-1 text-2xl font-black">$128,540</div>
             <svg viewBox="0 0 120 40" className="mt-2 h-10 w-full">
               <polyline
-                fill="none" stroke="oklch(0.66 0.19 145)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"
+                fill="none" stroke="var(--primary)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"
                 points="0,32 15,26 30,28 45,18 60,22 75,12 90,16 105,6 120,10"
               />
               <polyline
-                fill="oklch(0.66 0.19 145 / 0.15)" stroke="none"
+                fill="var(--primary)" fillOpacity="0.15" stroke="none"
                 points="0,32 15,26 30,28 45,18 60,22 75,12 90,16 105,6 120,10 120,40 0,40"
               />
             </svg>
@@ -430,7 +430,7 @@ function FreeTool() {
   return (
     <section className="py-20">
       <div className="mx-auto max-w-3xl px-4 md:px-6">
-        <div className="rounded-3xl bg-gradient-to-br from-primary to-emerald-700 p-10 text-primary-foreground shadow-2xl">
+        <div className="rounded-3xl bg-gradient-to-br from-holiday-green to-primary p-10 text-primary-foreground shadow-2xl">
           <div className="inline-flex items-center gap-2 rounded-full bg-white/20 px-3 py-1 text-xs font-semibold">
             <Sparkles className="h-3.5 w-3.5" /> Free Tool
           </div>

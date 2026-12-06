@@ -168,7 +168,7 @@ function ServiceCard({ service, index }: { service: Service; index: number }) {
           <motion.div
             whileHover={{ rotate: 6 }}
             transition={{ type: "spring", stiffness: 300, damping: 15 }}
-            className="grid h-14 w-14 place-items-center rounded-2xl bg-gradient-to-br from-primary to-emerald-500 text-primary-foreground shadow-lg shadow-primary/25 transition-transform duration-500 group-hover:rotate-6"
+            className="grid h-14 w-14 place-items-center rounded-2xl bg-gradient-to-br from-primary to-holiday-green text-primary-foreground shadow-lg shadow-primary/25 transition-transform duration-500 group-hover:rotate-6"
           >
             <Icon className="h-7 w-7" />
           </motion.div>

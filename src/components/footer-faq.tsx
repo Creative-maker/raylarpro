@@ -56,16 +56,16 @@ export function FooterFaq() {
   const active = GROUPS.find((g) => g.key === group)!;
 
   return (
-    <section className="relative border-b border-black/5 py-20">
+    <section className="relative border-b border-border py-20">
       <div className="mx-auto max-w-5xl px-4 md:px-6">
         <div className="text-center">
-          <span className="inline-flex items-center gap-2 rounded-full border border-black/10 bg-white/60 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-[#16A34A] backdrop-blur">
+          <span className="inline-flex items-center gap-2 rounded-full border border-border bg-background/80 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-primary backdrop-blur">
             FAQ
           </span>
           <h2 className="mt-5 text-3xl font-extrabold tracking-tight md:text-4xl">
-            Answers Before You <span className="text-[#16A34A]">Ask</span>
+            Answers Before You <span className="text-primary">Ask</span>
           </h2>
-          <p className="mx-auto mt-4 max-w-xl text-sm text-black/60 md:text-base">
+          <p className="mx-auto mt-4 max-w-xl text-sm text-muted-foreground md:text-base">
             Services, trust, products and guarantees , the questions merchants ask most, answered plainly.
           </p>
         </div>
@@ -83,10 +83,10 @@ export function FooterFaq() {
                   setGroup(key);
                   setOpen(GROUPS.find((g) => g.key === key)!.faqs[0]!.q);
                 }}
-                className={`inline-flex items-center gap-2 rounded-full border px-4 py-2 text-sm font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#16A34A] focus-visible:ring-offset-2 ${
+                className={`inline-flex items-center gap-2 rounded-full border px-4 py-2 text-sm font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 ${
                   isActive
-                    ? "border-transparent bg-[#0B0B0B] text-white shadow-[0_10px_30px_-12px_rgba(22,163,74,0.8)]"
-                    : "border-black/10 bg-white text-black/70 hover:border-[#16A34A]/40 hover:text-[#16A34A]"
+                    ? "border-transparent bg-foreground text-background shadow-lg shadow-primary/25"
+                    : "border-border bg-background text-foreground/75 hover:border-primary/40 hover:text-primary"
                 }`}
               >
                 <Icon className="h-4 w-4" aria-hidden="true" />
@@ -102,8 +102,8 @@ export function FooterFaq() {
             return (
               <div
                 key={f.q}
-                className={`rounded-2xl border bg-white/70 backdrop-blur transition-colors ${
-                  isOpen ? "border-[#16A34A]/40" : "border-black/10"
+                className={`rounded-2xl border bg-card/80 backdrop-blur transition-colors ${
+                  isOpen ? "border-primary/40" : "border-border"
                 }`}
               >
                 <h3>
@@ -111,16 +111,16 @@ export function FooterFaq() {
                     type="button"
                     aria-expanded={isOpen}
                     onClick={() => setOpen(isOpen ? null : f.q)}
-                    className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#16A34A] focus-visible:ring-offset-2 md:text-base"
+                    className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 md:text-base"
                   >
                     {f.q}
                     <ChevronDown
                       aria-hidden="true"
-                      className={`h-5 w-5 flex-none text-[#16A34A] transition-transform ${isOpen ? "rotate-180" : ""}`}
+                      className={`h-5 w-5 flex-none text-primary transition-transform ${isOpen ? "rotate-180" : ""}`}
                     />
                   </button>
                 </h3>
-                {isOpen && <div className="px-5 pb-5 text-sm leading-relaxed text-black/60">{f.a}</div>}
+                {isOpen && <div className="px-5 pb-5 text-sm leading-relaxed text-muted-foreground">{f.a}</div>}
               </div>
             );
           })}

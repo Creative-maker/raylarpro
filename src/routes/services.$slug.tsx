@@ -160,7 +160,7 @@ function ServiceDetailPage() {
                   key={p.title}
                   initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: "-60px" }} transition={{ duration: 0.45, delay: i * 0.06 }}
-                  className="rounded-2xl border border-border bg-card p-5 transition hover:border-primary/40 hover:shadow-[0_18px_40px_-24px_oklch(0.66_0.19_145/0.6)]"
+                  className="rounded-2xl border border-border bg-card p-5 transition hover:border-primary/40 hover:shadow-lg hover:shadow-primary/15"
                 >
                   <span className="grid h-9 w-9 place-items-center rounded-xl bg-primary-soft text-primary">
                     <Sparkles className="h-4 w-4" aria-hidden="true" />
@@ -238,7 +238,7 @@ function ServiceDetailPage() {
                 key={r.slug}
                 to="/services/$slug"
                 params={{ slug: r.slug }}
-                className="group rounded-2xl border border-border bg-card p-6 transition hover:-translate-y-1 hover:border-primary/40 hover:shadow-[0_20px_44px_-26px_oklch(0.66_0.19_145/0.65)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+                className="group rounded-2xl border border-border bg-card p-6 transition hover:-translate-y-1 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
               >
                 <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-primary">{r.categoryTitle}</div>
                 <h3 className="mt-2 text-lg font-bold tracking-tight">{r.name}</h3>
