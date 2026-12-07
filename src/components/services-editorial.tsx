@@ -103,7 +103,7 @@ function ArtAnalytics() {
         <motion.path
           d="M0 34 C 30 30, 45 18, 70 22 S 110 8, 135 14 S 175 2, 200 6"
           fill="none"
-          stroke="oklch(0.66 0.19 145)"
+          stroke="var(--primary)"
           strokeWidth="2"
           strokeLinecap="round"
           initial={{ pathLength: 0 }}
@@ -185,7 +185,7 @@ function ArtAds() {
         </div>
         <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-muted">
           <motion.div
-            className="h-full rounded-full bg-gradient-to-r from-primary to-emerald-400"
+            className="h-full rounded-full bg-gradient-to-r from-primary to-holiday-green"
             initial={{ width: 0 }}
             whileInView={{ width: "78%" }}
             viewport={{ once: true }}
@@ -248,7 +248,8 @@ function ArtAutomation() {
             <motion.path
               key={d}
               d={d}
-              stroke="oklch(0.66 0.19 145 / 0.45)"
+              stroke="var(--primary)"
+              strokeOpacity="0.45"
               strokeWidth="1.5"
               fill="none"
               initial={{ pathLength: 0 }}
@@ -437,7 +438,7 @@ function ServiceCard({ service, index }: { service: Service; index: number }) {
         to="/services"
         hash={service.slug}
         aria-label={`Learn more about ${service.title}`}
-        className="relative flex h-full flex-col rounded-[24px] border border-border bg-card/80 p-6 shadow-[0_1px_2px_rgba(0,0,0,0.04)] backdrop-blur-sm transition-all duration-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background focus-visible:-translate-y-1.5 focus-visible:border-primary/40 group-hover:-translate-y-1.5 group-hover:border-primary/40 group-hover:shadow-[0_28px_70px_-30px_oklch(0.66_0.19_145/0.45)] md:p-8"
+        className="relative flex h-full flex-col rounded-[24px] border border-border bg-card/80 p-6 shadow-sm backdrop-blur-sm transition-all duration-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background focus-visible:-translate-y-1.5 focus-visible:border-primary/40 group-hover:-translate-y-1.5 group-hover:border-primary/40 group-hover:shadow-xl group-hover:shadow-primary/15 md:p-8"
       >
 
         <div className={split ? "grid gap-6 md:grid-cols-2 md:items-center" : "flex h-full flex-col"}>

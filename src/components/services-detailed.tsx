@@ -250,7 +250,7 @@ function DetailedCard({ service, index }: { service: Detailed; index: number }) 
             <div className="mt-7 flex flex-wrap gap-3">
               <Link
                 to="/contact"
-                className="group/cta inline-flex items-center gap-2 rounded-full bg-foreground px-5 py-2.5 text-sm font-semibold text-background transition hover:shadow-[0_14px_40px_-10px_oklch(0.66_0.19_145/0.7)]"
+                className="group/cta inline-flex items-center gap-2 rounded-full bg-foreground px-5 py-2.5 text-sm font-semibold text-background transition hover:shadow-xl hover:shadow-primary/25"
               >
                 Start This Service
                 <span className="grid h-6 w-6 place-items-center rounded-full bg-primary text-primary-foreground transition-transform group-hover/cta:translate-x-0.5">

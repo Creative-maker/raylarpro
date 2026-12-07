@@ -160,7 +160,7 @@ function ServiceCard({ service, index }: { service: Service; index: number }) {
 
       <a
         href="#service-details"
-        className="relative flex h-full flex-col rounded-[20px] border border-border bg-card p-8 shadow-[0_1px_2px_rgba(0,0,0,0.04)] transition-all duration-500 group-hover:border-primary/40 group-hover:shadow-[0_20px_60px_-20px_oklch(0.66_0.19_145/0.35)]"
+        className="relative flex h-full flex-col rounded-[20px] border border-border bg-card p-8 shadow-sm transition-all duration-500 group-hover:border-primary/40 group-hover:shadow-xl group-hover:shadow-primary/15"
       >
 
         {/* icon */}

@@ -113,17 +113,17 @@ function GlassNode({
           initial={false}
           animate={{ opacity: isActive ? 1 : 0.55, scale: isActive ? 1.25 : 1 }}
           transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-          style={{ background: "radial-gradient(circle, rgba(22,163,74,0.45), transparent 70%)" }}
+          style={{ background: "radial-gradient(circle, color-mix(in oklab, var(--primary) 45%, transparent), transparent 70%)" }}
         />
         <motion.div
           className="relative flex h-full w-full flex-col items-center justify-center overflow-hidden rounded-full border bg-white/60 backdrop-blur-xl"
           initial={false}
           animate={{
-            borderColor: isActive ? "rgba(22,163,74,0.55)" : "rgba(255,255,255,0.7)",
-            backgroundColor: isActive ? "rgba(255,255,255,0.88)" : "rgba(255,255,255,0.6)",
+            borderColor: isActive ? "color-mix(in oklab, var(--primary) 55%, transparent)" : "color-mix(in oklab, var(--border) 70%, transparent)",
+            backgroundColor: isActive ? "color-mix(in oklab, var(--card) 88%, transparent)" : "color-mix(in oklab, var(--card) 60%, transparent)",
             boxShadow: isActive
-              ? "0 1px 0 rgba(255,255,255,0.9) inset, 0 30px 60px -20px rgba(22,163,74,0.45), 0 0 0 1px rgba(22,163,74,0.25)"
-              : "0 1px 0 rgba(255,255,255,0.9) inset, 0 20px 40px -20px rgba(11,11,11,0.15), 0 0 0 1px rgba(22,163,74,0.08)",
+              ? "0 1px 0 color-mix(in oklab, var(--card) 90%, transparent) inset, 0 30px 60px -20px color-mix(in oklab, var(--primary) 45%, transparent), 0 0 0 1px color-mix(in oklab, var(--primary) 25%, transparent)"
+              : "0 1px 0 color-mix(in oklab, var(--card) 90%, transparent) inset, 0 20px 40px -20px color-mix(in oklab, var(--foreground) 15%, transparent), 0 0 0 1px color-mix(in oklab, var(--primary) 8%, transparent)",
           }}
           transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
         >
@@ -185,12 +185,12 @@ function InfoPanel({ p, compact = false }: { p: Platform; compact?: boolean }) {
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, y: -12 }}
       transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-      className={`relative overflow-hidden rounded-[28px] border border-white/70 bg-white/70 p-6 backdrop-blur-2xl md:p-8 ${compact ? "" : ""}`}
-      style={{ boxShadow: "0 30px 60px -30px rgba(11,11,11,0.2), 0 0 0 1px rgba(22,163,74,0.06)" }}
+      className={`relative overflow-hidden rounded-[28px] border border-border bg-card/80 p-6 backdrop-blur-2xl md:p-8 ${compact ? "" : ""}`}
+      style={{ boxShadow: "0 30px 60px -30px color-mix(in oklab, var(--foreground) 20%, transparent), 0 0 0 1px color-mix(in oklab, var(--primary) 6%, transparent)" }}
     >
       <div
         className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full opacity-70"
-        style={{ background: "radial-gradient(circle, rgba(22,163,74,0.15), transparent 70%)" }}
+        style={{ background: "radial-gradient(circle, color-mix(in oklab, var(--primary) 15%, transparent), transparent 70%)" }}
       />
       <div className="relative flex flex-col gap-6 md:flex-row md:items-start md:justify-between">
         <div className="flex-1">
@@ -225,7 +225,7 @@ function InfoPanel({ p, compact = false }: { p: Platform; compact?: boolean }) {
           <button
             type="button"
             aria-label="View details"
-            className="grid h-12 w-12 place-items-center rounded-full bg-primary text-primary-foreground shadow-[0_10px_30px_-10px_rgba(22,163,74,0.6)] transition-transform hover:scale-105"
+            className="grid h-12 w-12 place-items-center rounded-full bg-primary text-primary-foreground shadow-lg shadow-primary/20 transition-transform hover:scale-105"
           >
             <ArrowUpRight className="h-5 w-5" />
           </button>
@@ -270,7 +270,7 @@ export function EcommerceStack() {
         className="pointer-events-none absolute inset-0"
         style={{
           background:
-            "radial-gradient(60% 40% at 50% 30%, rgba(22,163,74,0.07), transparent 70%), radial-gradient(40% 30% at 20% 80%, rgba(22,163,74,0.05), transparent 70%)",
+            "radial-gradient(60% 40% at 50% 30%, color-mix(in oklab, var(--primary) 7%, transparent), transparent 70%), radial-gradient(40% 30% at 20% 80%, color-mix(in oklab, var(--holiday-green) 5%, transparent), transparent 70%)",
         }}
       />
       <div className="pointer-events-none absolute left-1/4 top-24 h-40 w-40 rounded-full bg-primary/10 blur-3xl" />
@@ -304,8 +304,8 @@ export function EcommerceStack() {
             <svg viewBox={`0 0 ${W} ${H}`} className="absolute inset-0 h-full w-full overflow-visible">
               <defs>
                 <radialGradient id="linePulse" cx="50%" cy="50%" r="50%">
-                  <stop offset="0%" stopColor="#16A34A" stopOpacity="0.9" />
-                  <stop offset="100%" stopColor="#16A34A" stopOpacity="0" />
+                  <stop offset="0%" stopColor="var(--primary)" stopOpacity="0.9" />
+                  <stop offset="100%" stopColor="var(--primary)" stopOpacity="0" />
                 </radialGradient>
                 <filter id="lineGlow" x="-50%" y="-50%" width="200%" height="200%">
                   <feGaussianBlur stdDeviation="2.5" result="b" />
@@ -324,7 +324,7 @@ export function EcommerceStack() {
                   <g key={p.id}>
                     <motion.line
                       x1={CENTER.x} y1={CENTER.y} x2={x} y2={y}
-                      stroke="#0B0B0B"
+                      stroke="var(--foreground)"
                       initial={{ pathLength: 0, strokeOpacity: 0 }}
                       animate={inView ? {
                         pathLength: 1,
@@ -337,7 +337,7 @@ export function EcommerceStack() {
                     />
                     <motion.line
                       x1={CENTER.x} y1={CENTER.y} x2={x} y2={y}
-                      stroke="#16A34A"
+                      stroke="var(--primary)"
                       strokeLinecap="round"
                       filter="url(#lineGlow)"
                       initial={false}
@@ -350,7 +350,7 @@ export function EcommerceStack() {
                     {isHot && (
                       <motion.circle
                         r={4}
-                        fill="#16A34A"
+                        fill="var(--primary)"
                         filter="url(#lineGlow)"
                         initial={{ cx: CENTER.x, cy: CENTER.y, opacity: 0 }}
                         animate={{ cx: [CENTER.x, x], cy: [CENTER.y, y], opacity: [0, 1, 0] }}
@@ -415,7 +415,7 @@ export function EcommerceStack() {
                     key={p.id}
                     onClick={() => { setMobileIdx(i); setActiveId(p.id); }}
                     className={`relative flex min-w-[140px] snap-center flex-col items-center gap-2 rounded-2xl border p-4 backdrop-blur-xl transition-all ${
-                      isSel ? "border-primary/40 bg-white shadow-[0_20px_40px_-20px_rgba(22,163,74,0.4)]" : "border-white/70 bg-white/60"
+                      isSel ? "border-primary/40 bg-card shadow-lg shadow-primary/20" : "border-border/70 bg-card/60"
                     }`}
                   >
                     <div className="grid h-12 w-12 place-items-center rounded-full bg-primary-soft text-primary">
@@ -466,11 +466,11 @@ function GlassCenterMobile() {
     <div className="relative mx-auto flex h-36 w-36 items-center justify-center">
       <div
         className="absolute inset-0 rounded-full opacity-70 blur-2xl"
-        style={{ background: "radial-gradient(circle, rgba(22,163,74,0.35), transparent 70%)" }}
+        style={{ background: "radial-gradient(circle, color-mix(in oklab, var(--primary) 35%, transparent), transparent 70%)" }}
       />
       <div
         className="relative flex h-full w-full flex-col items-center justify-center rounded-full border border-white/70 bg-white/70 backdrop-blur-xl"
-        style={{ boxShadow: "0 20px 40px -20px rgba(11,11,11,0.15), 0 0 0 1px rgba(22,163,74,0.1)" }}
+        style={{ boxShadow: "0 20px 40px -20px color-mix(in oklab, var(--foreground) 15%, transparent), 0 0 0 1px color-mix(in oklab, var(--primary) 10%, transparent)" }}
       >
         <div className="grid place-items-center rounded-full bg-primary-soft p-2 text-primary">
           <Icon className="h-8 w-8" />
